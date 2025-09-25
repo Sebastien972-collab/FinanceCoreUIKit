@@ -18,6 +18,10 @@ let package = Package(
         .target(
             name: "FinanceCoreUIKit"
         ),
+        .target(
+            name: "Colors",
+            resources: [.process("Resources/Colors.xcassets")]
+        ),
         .testTarget(
             name: "FinanceCoreUIKitTests",
             dependencies: ["FinanceCoreUIKit"]
